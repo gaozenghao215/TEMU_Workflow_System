@@ -1,0 +1,12 @@
+{
+  "model_type": 1,
+  "book_names": [
+    "道德经",
+    "傲慢与偏见"
+  ],
+  "siliconflow_api_key": "",
+  "target_count": 30,
+  "output_path": "./1_文本生成/outputs",
+  "output_filename": "",
+  "batch_size": 50
+}

@@ -1,0 +1,42 @@
+{
+  "server": {
+    "address": "127.0.0.1:8188"
+  },
+  "workflows": {
+    "shengtu": {
+      "prompt_source": "file",
+      "count": 50,
+      "prompt_file": "D:\\TEMU_Workflow_System\\2_飞书管理\\outputs\\english_prompts.txt"
+    },
+    "koutu": {
+      "input_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh生图",
+      "output_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图"
+    },
+    "taotu": {
+      "input_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图",
+      "output_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh套图"
+    }
+  },
+  "pipeline": {
+    "order": ["shengtu", "koutu", "taotu"],
+    "shengtu": {
+      "enabled": true
+    },
+    "koutu": {
+      "enabled": true
+    },
+    "taotu": {
+      "enabled": true
+    }
+  },
+  "output": {
+    "path": "./3_2图像生成/outputs",
+    "shengtu_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh生图",
+    "koutu_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图",
+    "taotu_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh套图"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "./3_2图像生成/logs/app.log"
+  }
+}

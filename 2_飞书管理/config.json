@@ -1,0 +1,19 @@
+{
+  "operation_mode": 3,
+  "APP_ID": "cli_a868be8bfb77900b",
+  "APP_SECRET": "HeBxKhxY2RWbkqaMDVKwZ1uDOrhPEbnJ",
+  "APP_TOKEN": "QkYqb7rn7aai19siRiOcG4ADnTe",
+  "TABLE_ID": "tblFM6q4q7mrQzcZ",
+  "prompt_field": "英文提示词",
+  "title_field": "取标题",
+  "max_elements": 5,
+  "character_field": "请输入人物/神兽",
+  "chinese_check_field": "判断是否有中文",
+  "title_chinese_check_field": "判断标题是否有中文",
+  "export_status_field": "导出状态",
+  "output_path": "./2_飞书管理/outputs",
+  "english_prompts_filename": "english_prompts.txt",
+  "product_titles_filename": "product_titles.csv",
+  "unified_csv_filename": "product_data.csv",
+  "json_folder_path": "D:/TEMU_Workflow_System/1_文本生成/outputs"
+}

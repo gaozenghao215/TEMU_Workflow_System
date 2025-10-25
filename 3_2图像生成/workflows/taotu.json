@@ -1,0 +1,631 @@
+{
+  "160": {
+    "inputs": {
+      "mode": "pixels",
+      "origin": "topleft",
+      "x": [
+        "327",
+        0
+      ],
+      "y": [
+        "330",
+        0
+      ],
+      "width": [
+        "329",
+        0
+      ],
+      "height": [
+        "328",
+        0
+      ],
+      "image_width": 512,
+      "image_height": 512,
+      "copy_image_size": [
+        "162",
+        0
+      ]
+    },
+    "class_type": "Create Rect Mask",
+    "_meta": {
+      "title": "Create Rect Mask"
+    }
+  },
+  "161": {
+    "inputs": {
+      "resize_behavior": "keep_ratio_fit",
+      "image_base": [
+        "222",
+        0
+      ],
+      "image_to_paste": [
+        "324",
+        0
+      ],
+      "mask": [
+        "160",
+        0
+      ]
+    },
+    "class_type": "Paste By Mask",
+    "_meta": {
+      "title": "Paste By Mask"
+    }
+  },
+  "162": {
+    "inputs": {
+      "image": "模板图黑.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载图像"
+    }
+  },
+  "164": {
+    "inputs": {
+      "output_path": [
+        "419",
+        0
+      ],
+      "filename_prefix": [
+        "349",
+        0
+      ],
+      "filename_delimiter": "_",
+      "filename_number_padding": 2,
+      "filename_number_start": "false",
+      "extension": "png",
+      "dpi": 72,
+      "quality": 100,
+      "optimize_image": "true",
+      "lossless_webp": "false",
+      "overwrite_mode": "false",
+      "show_history": "false",
+      "show_history_by_prefix": "false",
+      "embed_workflow": "false",
+      "show_previews": "false",
+      "images": [
+        "161",
+        0
+      ]
+    },
+    "class_type": "Image Save",
+    "_meta": {
+      "title": "Image Save"
+    }
+  },
+  "213": {
+    "inputs": {
+      "images": [
+        "164",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像"
+    }
+  },
+  "222": {
+    "inputs": {
+      "max_width": [
+        "225",
+        0
+      ],
+      "max_height": [
+        "226",
+        0
+      ],
+      "min_width": 0,
+      "min_height": 0,
+      "crop_if_required": "no",
+      "images": [
+        "162",
+        0
+      ]
+    },
+    "class_type": "ConstrainImage|pysssss",
+    "_meta": {
+      "title": "Constrain Image 🐍"
+    }
+  },
+  "225": {
+    "inputs": {
+      "int": 1340
+    },
+    "class_type": "Primitive integer [Crystools]",
+    "_meta": {
+      "title": "🪛 Primitive integer"
+    }
+  },
+  "226": {
+    "inputs": {
+      "int": 1785
+    },
+    "class_type": "Primitive integer [Crystools]",
+    "_meta": {
+      "title": "🪛 Primitive integer"
+    }
+  },
+  "228": {
+    "inputs": {
+      "output_path": [
+        "419",
+        0
+      ],
+      "filename_prefix": [
+        "352",
+        0
+      ],
+      "filename_delimiter": "_",
+      "filename_number_padding": 2,
+      "filename_number_start": "false",
+      "extension": "png",
+      "dpi": 72,
+      "quality": 100,
+      "optimize_image": "true",
+      "lossless_webp": "false",
+      "overwrite_mode": "false",
+      "show_history": "false",
+      "show_history_by_prefix": "false",
+      "embed_workflow": "false",
+      "show_previews": "false",
+      "images": [
+        "230",
+        0
+      ]
+    },
+    "class_type": "Image Save",
+    "_meta": {
+      "title": "Image Save"
+    }
+  },
+  "230": {
+    "inputs": {
+      "resize_behavior": "keep_ratio_fit",
+      "image_base": [
+        "233",
+        0
+      ],
+      "image_to_paste": [
+        "324",
+        0
+      ],
+      "mask": [
+        "160",
+        0
+      ]
+    },
+    "class_type": "Paste By Mask",
+    "_meta": {
+      "title": "Paste By Mask"
+    }
+  },
+  "231": {
+    "inputs": {
+      "image": "模板图.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载图像"
+    }
+  },
+  "232": {
+    "inputs": {
+      "images": [
+        "228",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像"
+    }
+  },
+  "233": {
+    "inputs": {
+      "max_width": [
+        "225",
+        0
+      ],
+      "max_height": [
+        "226",
+        0
+      ],
+      "min_width": 0,
+      "min_height": 0,
+      "crop_if_required": "no",
+      "images": [
+        "231",
+        0
+      ]
+    },
+    "class_type": "ConstrainImage|pysssss",
+    "_meta": {
+      "title": "Constrain Image 🐍"
+    }
+  },
+  "315": {
+    "inputs": {
+      "image_1": [
+        "164",
+        0
+      ],
+      "image_2": [
+        "228",
+        0
+      ]
+    },
+    "class_type": "CR Image List Simple",
+    "_meta": {
+      "title": "CR Image List Simple (Legacy)"
+    }
+  },
+  "316": {
+    "inputs": {
+      "image_3": [
+        "324",
+        0
+      ],
+      "image_4": [
+        "324",
+        0
+      ],
+      "image_5": [
+        "324",
+        0
+      ],
+      "image_list_simple": [
+        "315",
+        0
+      ]
+    },
+    "class_type": "CR Image List Simple",
+    "_meta": {
+      "title": "CR Image List Simple (Legacy)"
+    }
+  },
+  "322": {
+    "inputs": {
+      "default": 0,
+      "string": [
+        "316",
+        1
+      ]
+    },
+    "class_type": "String to Int",
+    "_meta": {
+      "title": "String to Int"
+    }
+  },
+  "324": {
+    "inputs": {
+      "any_01": [
+        "385",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)"
+    }
+  },
+  "327": {
+    "inputs": {
+      "Number": "400"
+    },
+    "class_type": "Float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "328": {
+    "inputs": {
+      "Number": "600"
+    },
+    "class_type": "Float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "329": {
+    "inputs": {
+      "Number": "600"
+    },
+    "class_type": "Float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "330": {
+    "inputs": {
+      "Number": "400"
+    },
+    "class_type": "Float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "349": {
+    "inputs": {
+      "delimiter": "_",
+      "string1": [
+        "350",
+        0
+      ],
+      "string2": [
+        "419",
+        0
+      ]
+    },
+    "class_type": "JoinStrings",
+    "_meta": {
+      "title": "Join Strings"
+    }
+  },
+  "350": {
+    "inputs": {
+      "value": "A"
+    },
+    "class_type": "PrimitiveString",
+    "_meta": {
+      "title": "字符串"
+    }
+  },
+  "351": {
+    "inputs": {
+      "value": "B"
+    },
+    "class_type": "PrimitiveString",
+    "_meta": {
+      "title": "字符串"
+    }
+  },
+  "352": {
+    "inputs": {
+      "delimiter": "_",
+      "string1": [
+        "351",
+        0
+      ],
+      "string2": [
+        "419",
+        0
+      ]
+    },
+    "class_type": "JoinStrings",
+    "_meta": {
+      "title": "Join Strings"
+    }
+  },
+  "385": {
+    "inputs": {
+      "image": [
+        "418",
+        0
+      ],
+      "mask": [
+        "386",
+        0
+      ]
+    },
+    "class_type": "FL_ApplyMask",
+    "_meta": {
+      "title": "FL Apply Mask"
+    }
+  },
+  "386": {
+    "inputs": {
+      "mask": [
+        "408",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "反转遮罩"
+    }
+  },
+  "397": {
+    "inputs": {
+      "text": "0",
+      "anything": [
+        "403",
+        1
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "展示任何"
+    }
+  },
+  "398": {
+    "inputs": {
+      "int": 3
+    },
+    "class_type": "Primitive integer [Crystools]",
+    "_meta": {
+      "title": "🪛 Primitive integer"
+    }
+  },
+  "399": {
+    "inputs": {
+      "int": 610
+    },
+    "class_type": "Primitive integer [Crystools]",
+    "_meta": {
+      "title": "🪛 Primitive integer"
+    }
+  },
+  "400": {
+    "inputs": {
+      "text": "3",
+      "anything": [
+        "398",
+        0
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "展示任何"
+    }
+  },
+  "401": {
+    "inputs": {
+      "mode": "always",
+      "volume": 1,
+      "file": "notify.mp3",
+      "any": [
+        "406",
+        0
+      ]
+    },
+    "class_type": "PlaySound|pysssss",
+    "_meta": {
+      "title": "PlaySound 🐍"
+    }
+  },
+  "402": {
+    "inputs": {
+      "string": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图"
+    },
+    "class_type": "StringConstant",
+    "_meta": {
+      "title": "String Constant"
+    }
+  },
+  "403": {
+    "inputs": {
+      "total": [
+        "398",
+        0
+      ]
+    },
+    "class_type": "easy forLoopStart",
+    "_meta": {
+      "title": "For循环-开始"
+    }
+  },
+  "404": {
+    "inputs": {
+      "operator": "+",
+      "a": [
+        "403",
+        1
+      ],
+      "b": [
+        "399",
+        0
+      ]
+    },
+    "class_type": "LayerUtility: NumberCalculator",
+    "_meta": {
+      "title": "图层工具：数字计算器"
+    }
+  },
+  "405": {
+    "inputs": {
+      "directory": [
+        "402",
+        0
+      ],
+      "image_load_cap": 1,
+      "start_index": [
+        "404",
+        0
+      ],
+      "load_always": false,
+      "sort_method": "None"
+    },
+    "class_type": "LoadImageListFromDir //Inspire",
+    "_meta": {
+      "title": "Load Image List From Dir (Inspire)"
+    }
+  },
+  "406": {
+    "inputs": {
+      "flow": [
+        "403",
+        0
+      ],
+      "initial_value1": [
+        "322",
+        0
+      ]
+    },
+    "class_type": "easy forLoopEnd",
+    "_meta": {
+      "title": "For循环-结束"
+    }
+  },
+  "408": {
+    "inputs": {
+      "any_02": [
+        "405",
+        1
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)"
+    }
+  },
+  "410": {
+    "inputs": {
+      "any_02": [
+        "405",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)"
+    }
+  },
+  "414": {
+    "inputs": {
+      "string": "gzh套图"
+    },
+    "class_type": "StringConstant",
+    "_meta": {
+      "title": "String Constant"
+    }
+  },
+  "417": {
+    "inputs": {
+      "cardCode": "ziheAI.com",
+      "passthrough": [
+        "410",
+        0
+      ]
+    },
+    "class_type": "ZiheAuth",
+    "_meta": {
+      "title": "🔑 验证免费(ziheAI.com)微信ziheAI567"
+    }
+  },
+  "418": {
+    "inputs": {
+      "input_data": [
+        "417",
+        0
+      ]
+    },
+    "class_type": "RandomDate",
+    "_meta": {
+      "title": "🔄 日期+随机字符串"
+    }
+  },
+  "419": {
+    "inputs": {
+      "any_03": [
+        "414",
+        0
+      ]
+    },
+    "class_type": "Any Switch (rgthree)",
+    "_meta": {
+      "title": "Any Switch (rgthree)"
+    }
+  }
+}
