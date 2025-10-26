@@ -1,0 +1,303 @@
+[2025-10-25 22:15:59,214] 系统初始化完成
+[2025-10-25 22:16:07,587] 正在启动浏览器...
+[2025-10-25 22:16:07,823] 正在启动浏览器...
+[2025-10-25 22:16:07,823] 正在配置Chrome浏览器选项...
+[2025-10-25 22:16:07,824] 正在检测Chrome浏览器版本...
+[2025-10-25 22:16:07,824] [DEBUG] 尝试通过路径获取Chrome版本: C:\Program Files\Google\Chrome\Application\chrome.exe
+[2025-10-25 22:16:07,911] [DEBUG] Chrome版本信息输出: 正在现有的浏览器会话中打开。
+[2025-10-25 22:16:07,912] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome
+[2025-10-25 22:16:07,913] [DEBUG] 路径不存在: google-chrome
+[2025-10-25 22:16:07,915] [DEBUG] 尝试通过路径获取Chrome版本: chrome
+[2025-10-25 22:16:07,917] [DEBUG] 路径不存在: chrome
+[2025-10-25 22:16:07,918] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome-stable
+[2025-10-25 22:16:07,919] [DEBUG] 路径不存在: google-chrome-stable
+[2025-10-25 22:16:07,919] 尝试通过Windows注册表获取Chrome版本...
+[2025-10-25 22:16:07,920] 通过注册表成功检测到Chrome版本: 141.0.7390.108
+[2025-10-25 22:16:07,920] 当前Chrome浏览器版本: 141.0.7390.108
+[2025-10-25 22:16:07,920] 需要匹配的ChromeDriver主版本: 141
+[2025-10-25 22:16:07,921] 正在检查本地ChromeDriver...
+[2025-10-25 22:16:07,921] 开始检查本地ChromeDriver...
+[2025-10-25 22:16:07,922] 正在检查系统PATH中的ChromeDriver...
+[2025-10-25 22:16:07,926] 在系统PATH中未找到ChromeDriver
+[2025-10-25 22:16:07,926] 正在检查项目目录中的ChromeDriver...
+[2025-10-25 22:16:07,927] 在项目目录中未找到ChromeDriver: D:\TEMU_Workflow_System\5_批量上架\chromedriver.exe
+[2025-10-25 22:16:07,927] 正在检查常见的缓存目录...
+[2025-10-25 22:16:07,928] 正在检查缓存目录: C:\Users\Administrator\.wdm\drivers\chromedriver
+[2025-10-25 22:16:07,928] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:16:07,929] 正在检查缓存目录: C:\Users\Administrator\.cache\selenium
+[2025-10-25 22:16:07,929] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+[2025-10-25 22:16:07,930] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[2025-10-25 22:16:07,933] 正在检查缓存目录: D:\TEMU_Workflow_System\.wdm\drivers\chromedriver
+[2025-10-25 22:16:07,934] 缓存目录不存在: D:\TEMU_Workflow_System\.wdm\drivers\chromedriver
+[2025-10-25 22:16:07,934] 总共找到 3 个ChromeDriver版本
+[2025-10-25 22:16:07,935] 正在检测Chrome浏览器版本...
+[2025-10-25 22:16:07,936] [DEBUG] 尝试通过路径获取Chrome版本: C:\Program Files\Google\Chrome\Application\chrome.exe
+[2025-10-25 22:16:08,001] [DEBUG] Chrome版本信息输出: 正在现有的浏览器会话中打开。
+[2025-10-25 22:16:08,002] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome
+[2025-10-25 22:16:08,005] [DEBUG] 路径不存在: google-chrome
+[2025-10-25 22:16:08,006] [DEBUG] 尝试通过路径获取Chrome版本: chrome
+[2025-10-25 22:16:08,007] [DEBUG] 路径不存在: chrome
+[2025-10-25 22:16:08,009] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome-stable
+[2025-10-25 22:16:08,011] [DEBUG] 路径不存在: google-chrome-stable
+[2025-10-25 22:16:08,012] 尝试通过Windows注册表获取Chrome版本...
+[2025-10-25 22:16:08,013] 通过注册表成功检测到Chrome版本: 141.0.7390.108
+[2025-10-25 22:16:08,014] 正在寻找匹配Chrome主版本 141 的ChromeDriver
+[2025-10-25 22:16:08,014] 找到主版本匹配的ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:16:08,015] 选择主版本匹配的ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:16:08,016] 使用本地ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:16:08,016] 正在创建浏览器服务...
+[2025-10-25 22:16:08,017] 正在启动Chrome浏览器...
+[2025-10-25 22:16:09,060] Chrome浏览器启动成功
+[2025-10-25 22:16:09,062] [DEBUG] 浏览器实例创建完成，当前窗口句柄数量: 1
+[2025-10-25 22:16:09,062] 正在加载保存的登录信息...
+[2025-10-25 22:16:09,064] 未找到保存的登录信息
+[2025-10-25 22:16:09,064] 浏览器启动成功
+[2025-10-25 22:16:09,065] [DEBUG] 浏览器启动后窗口句柄数量: 1
+[2025-10-25 22:16:09,068] [DEBUG] 当前窗口句柄列表: ['B937E23CBE3B946A44EC4EC6EC482F6F']
+[2025-10-25 22:16:09,073] [DEBUG] 当前活动窗口URL: data:,
+[2025-10-25 22:16:09,075] [DEBUG] 当前窗口句柄: B937E23CBE3B946A44EC4EC6EC482F6F
+[2025-10-25 22:16:09,075] 正在打开新增产品页面...
+[2025-10-25 22:16:09,543] 已打开新增产品页面
+[2025-10-25 22:16:09,546] [DEBUG] 打开页面后窗口句柄数量: 1
+[2025-10-25 22:16:09,547] [DEBUG] 打开页面后窗口句柄列表: ['B937E23CBE3B946A44EC4EC6EC482F6F']
+[2025-10-25 22:16:09,548] 正在检查登录状态...
+[2025-10-25 22:16:09,549] 正在检测登录状态...
+[2025-10-25 22:16:19,769] 检测到登录表单，需要手动登录
+[2025-10-25 22:16:19,770] 等待用户登录...
+[2025-10-25 22:16:19,771] 等待用户手动登录，最长等待5分钟...
+[2025-10-25 22:17:23,714] 浏览器管理出错: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0xcdfe43+66515]
+	GetHandleVerifier [0x0xcdfe84+66580]
+	(No symbol) [0x0xacdc48]
+	(No symbol) [0x0xabce80]
+	(No symbol) [0x0xadb81b]
+	(No symbol) [0x0xb41c25]
+	(No symbol) [0x0xb5c4d9]
+	(No symbol) [0x0xb3afc6]
+	(No symbol) [0x0xb0c2ca]
+	(No symbol) [0x0xb0d154]
+	GetHandleVerifier [0x0xf37353+2521315]
+	GetHandleVerifier [0x0xf322d3+2500707]
+	GetHandleVerifier [0x0xd07c94+229924]
+	GetHandleVerifier [0x0xcf81f8+165768]
+	GetHandleVerifier [0x0xcfecad+193085]
+	GetHandleVerifier [0x0xce8158+100072]
+	GetHandleVerifier [0x0xce82f0+100480]
+	GetHandleVerifier [0x0xcd25aa+11066]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7789d09b+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7789d021+561]
+
+[2025-10-25 22:17:23,716] 浏览器已启动
+[2025-10-25 22:17:24,209] 浏览器已关闭
+[2025-10-25 22:17:55,235] 系统初始化完成
+[2025-10-25 22:17:58,761] 正在启动浏览器...
+[2025-10-25 22:17:58,954] 正在启动浏览器...
+[2025-10-25 22:17:58,955] 正在配置Chrome浏览器选项...
+[2025-10-25 22:17:58,955] 正在检测Chrome浏览器版本...
+[2025-10-25 22:17:58,955] [DEBUG] 尝试通过路径获取Chrome版本: C:\Program Files\Google\Chrome\Application\chrome.exe
+[2025-10-25 22:17:59,010] [DEBUG] Chrome版本信息输出: 正在现有的浏览器会话中打开。
+[2025-10-25 22:17:59,011] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome
+[2025-10-25 22:17:59,012] [DEBUG] 路径不存在: google-chrome
+[2025-10-25 22:17:59,013] [DEBUG] 尝试通过路径获取Chrome版本: chrome
+[2025-10-25 22:17:59,015] [DEBUG] 路径不存在: chrome
+[2025-10-25 22:17:59,016] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome-stable
+[2025-10-25 22:17:59,018] [DEBUG] 路径不存在: google-chrome-stable
+[2025-10-25 22:17:59,018] 尝试通过Windows注册表获取Chrome版本...
+[2025-10-25 22:17:59,019] 通过注册表成功检测到Chrome版本: 141.0.7390.108
+[2025-10-25 22:17:59,019] 当前Chrome浏览器版本: 141.0.7390.108
+[2025-10-25 22:17:59,020] 需要匹配的ChromeDriver主版本: 141
+[2025-10-25 22:17:59,020] 正在检查本地ChromeDriver...
+[2025-10-25 22:17:59,020] 开始检查本地ChromeDriver...
+[2025-10-25 22:17:59,021] 正在检查系统PATH中的ChromeDriver...
+[2025-10-25 22:17:59,026] 在系统PATH中未找到ChromeDriver
+[2025-10-25 22:17:59,026] 正在检查项目目录中的ChromeDriver...
+[2025-10-25 22:17:59,027] 在项目目录中未找到ChromeDriver: D:\TEMU_Workflow_System\5_批量上架\chromedriver.exe
+[2025-10-25 22:17:59,028] 正在检查常见的缓存目录...
+[2025-10-25 22:17:59,028] 正在检查缓存目录: C:\Users\Administrator\.wdm\drivers\chromedriver
+[2025-10-25 22:17:59,032] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:17:59,032] 正在检查缓存目录: C:\Users\Administrator\.cache\selenium
+[2025-10-25 22:17:59,033] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+[2025-10-25 22:17:59,034] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[2025-10-25 22:17:59,035] 正在检查缓存目录: D:\TEMU_Workflow_System\.wdm\drivers\chromedriver
+[2025-10-25 22:17:59,035] 缓存目录不存在: D:\TEMU_Workflow_System\.wdm\drivers\chromedriver
+[2025-10-25 22:17:59,036] 总共找到 3 个ChromeDriver版本
+[2025-10-25 22:17:59,036] 正在检测Chrome浏览器版本...
+[2025-10-25 22:17:59,037] [DEBUG] 尝试通过路径获取Chrome版本: C:\Program Files\Google\Chrome\Application\chrome.exe
+[2025-10-25 22:17:59,104] [DEBUG] Chrome版本信息输出: 正在现有的浏览器会话中打开。
+[2025-10-25 22:17:59,104] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome
+[2025-10-25 22:17:59,106] [DEBUG] 路径不存在: google-chrome
+[2025-10-25 22:17:59,106] [DEBUG] 尝试通过路径获取Chrome版本: chrome
+[2025-10-25 22:17:59,108] [DEBUG] 路径不存在: chrome
+[2025-10-25 22:17:59,109] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome-stable
+[2025-10-25 22:17:59,110] [DEBUG] 路径不存在: google-chrome-stable
+[2025-10-25 22:17:59,111] 尝试通过Windows注册表获取Chrome版本...
+[2025-10-25 22:17:59,112] 通过注册表成功检测到Chrome版本: 141.0.7390.108
+[2025-10-25 22:17:59,112] 正在寻找匹配Chrome主版本 141 的ChromeDriver
+[2025-10-25 22:17:59,113] 找到主版本匹配的ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:17:59,113] 选择主版本匹配的ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:17:59,114] 使用本地ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 22:17:59,115] 正在创建浏览器服务...
+[2025-10-25 22:17:59,118] 正在启动Chrome浏览器...
+[2025-10-25 22:18:00,151] Chrome浏览器启动成功
+[2025-10-25 22:18:00,152] [DEBUG] 浏览器实例创建完成，当前窗口句柄数量: 1
+[2025-10-25 22:18:00,152] 正在加载保存的登录信息...
+[2025-10-25 22:18:00,153] 未找到保存的登录信息
+[2025-10-25 22:18:00,154] 浏览器启动成功
+[2025-10-25 22:18:00,154] [DEBUG] 浏览器启动后窗口句柄数量: 1
+[2025-10-25 22:18:00,155] [DEBUG] 当前窗口句柄列表: ['CD22CAF4BB193CED5EAA2C474BB82497']
+[2025-10-25 22:18:00,161] [DEBUG] 当前活动窗口URL: data:,
+[2025-10-25 22:18:00,163] [DEBUG] 当前窗口句柄: CD22CAF4BB193CED5EAA2C474BB82497
+[2025-10-25 22:18:00,163] 正在打开新增产品页面...
+[2025-10-25 22:18:00,566] 已打开新增产品页面
+[2025-10-25 22:18:00,568] [DEBUG] 打开页面后窗口句柄数量: 1
+[2025-10-25 22:18:00,570] [DEBUG] 打开页面后窗口句柄列表: ['CD22CAF4BB193CED5EAA2C474BB82497']
+[2025-10-25 22:18:00,570] 正在检查登录状态...
+[2025-10-25 22:18:00,571] 正在检测登录状态...
+[2025-10-25 22:18:10,952] 检测到登录表单，需要手动登录
+[2025-10-25 22:18:10,953] 等待用户登录...
+[2025-10-25 22:18:10,953] 等待用户手动登录，最长等待5分钟...
+[2025-10-25 22:18:18,632] 浏览器管理出错: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0xcdfe43+66515]
+	GetHandleVerifier [0x0xcdfe84+66580]
+	(No symbol) [0x0xacdc48]
+	(No symbol) [0x0xabce80]
+	(No symbol) [0x0xadb81b]
+	(No symbol) [0x0xb41c25]
+	(No symbol) [0x0xb5c4d9]
+	(No symbol) [0x0xb3afc6]
+	(No symbol) [0x0xb0c2ca]
+	(No symbol) [0x0xb0d154]
+	GetHandleVerifier [0x0xf37353+2521315]
+	GetHandleVerifier [0x0xf322d3+2500707]
+	GetHandleVerifier [0x0xd07c94+229924]
+	GetHandleVerifier [0x0xcf81f8+165768]
+	GetHandleVerifier [0x0xcfecad+193085]
+	GetHandleVerifier [0x0xce8158+100072]
+	GetHandleVerifier [0x0xce82f0+100480]
+	GetHandleVerifier [0x0xcd25aa+11066]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7789d09b+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7789d021+561]
+
+[2025-10-25 22:18:18,639] 浏览器已启动
+[2025-10-25 22:18:20,253] 浏览器已关闭
+[2025-10-25 23:00:47,110] 系统初始化完成
+[2025-10-25 23:00:56,222] 正在启动浏览器...
+[2025-10-25 23:00:56,428] 正在启动浏览器...
+[2025-10-25 23:00:56,430] 正在配置Chrome浏览器选项...
+[2025-10-25 23:00:56,430] 正在检测Chrome浏览器版本...
+[2025-10-25 23:00:56,431] [DEBUG] 尝试通过路径获取Chrome版本: C:\Program Files\Google\Chrome\Application\chrome.exe
+[2025-10-25 23:00:56,493] [DEBUG] Chrome版本信息输出: 正在现有的浏览器会话中打开。
+[2025-10-25 23:00:56,493] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome
+[2025-10-25 23:00:56,495] [DEBUG] 路径不存在: google-chrome
+[2025-10-25 23:00:56,496] [DEBUG] 尝试通过路径获取Chrome版本: chrome
+[2025-10-25 23:00:56,496] [DEBUG] 路径不存在: chrome
+[2025-10-25 23:00:56,497] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome-stable
+[2025-10-25 23:00:56,498] [DEBUG] 路径不存在: google-chrome-stable
+[2025-10-25 23:00:56,499] 尝试通过Windows注册表获取Chrome版本...
+[2025-10-25 23:00:56,499] 通过注册表成功检测到Chrome版本: 141.0.7390.108
+[2025-10-25 23:00:56,499] 当前Chrome浏览器版本: 141.0.7390.108
+[2025-10-25 23:00:56,500] 需要匹配的ChromeDriver主版本: 141
+[2025-10-25 23:00:56,500] 正在检查本地ChromeDriver...
+[2025-10-25 23:00:56,501] 开始检查本地ChromeDriver...
+[2025-10-25 23:00:56,502] 正在检查系统PATH中的ChromeDriver...
+[2025-10-25 23:00:56,505] 在系统PATH中未找到ChromeDriver
+[2025-10-25 23:00:56,506] 正在检查项目目录中的ChromeDriver...
+[2025-10-25 23:00:56,507] 在项目目录中未找到ChromeDriver: D:\TEMU_Workflow_System\5_批量上架\chromedriver.exe
+[2025-10-25 23:00:56,508] 正在检查常见的缓存目录...
+[2025-10-25 23:00:56,508] 正在检查缓存目录: C:\Users\Administrator\.wdm\drivers\chromedriver
+[2025-10-25 23:00:56,509] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 23:00:56,509] 正在检查缓存目录: C:\Users\Administrator\.cache\selenium
+[2025-10-25 23:00:56,509] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+[2025-10-25 23:00:56,510] 在缓存目录中找到ChromeDriver: C:\Users\Administrator\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[2025-10-25 23:00:56,510] 正在检查缓存目录: D:\TEMU_Workflow_System\.wdm\drivers\chromedriver
+[2025-10-25 23:00:56,511] 缓存目录不存在: D:\TEMU_Workflow_System\.wdm\drivers\chromedriver
+[2025-10-25 23:00:56,512] 总共找到 3 个ChromeDriver版本
+[2025-10-25 23:00:56,512] 正在检测Chrome浏览器版本...
+[2025-10-25 23:00:56,513] [DEBUG] 尝试通过路径获取Chrome版本: C:\Program Files\Google\Chrome\Application\chrome.exe
+[2025-10-25 23:00:56,581] [DEBUG] Chrome版本信息输出: 正在现有的浏览器会话中打开。
+[2025-10-25 23:00:56,582] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome
+[2025-10-25 23:00:56,585] [DEBUG] 路径不存在: google-chrome
+[2025-10-25 23:00:56,586] [DEBUG] 尝试通过路径获取Chrome版本: chrome
+[2025-10-25 23:00:56,589] [DEBUG] 路径不存在: chrome
+[2025-10-25 23:00:56,589] [DEBUG] 尝试通过路径获取Chrome版本: google-chrome-stable
+[2025-10-25 23:00:56,592] [DEBUG] 路径不存在: google-chrome-stable
+[2025-10-25 23:00:56,592] 尝试通过Windows注册表获取Chrome版本...
+[2025-10-25 23:00:56,593] 通过注册表成功检测到Chrome版本: 141.0.7390.108
+[2025-10-25 23:00:56,594] 正在寻找匹配Chrome主版本 141 的ChromeDriver
+[2025-10-25 23:00:56,594] 找到主版本匹配的ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 23:00:56,595] 选择主版本匹配的ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 23:00:56,595] 使用本地ChromeDriver: C:\Users\Administrator\.wdm\drivers\chromedriver\win64\141.0.7390.122\chromedriver-win32\chromedriver.exe
+[2025-10-25 23:00:56,596] 正在创建浏览器服务...
+[2025-10-25 23:00:56,598] 正在启动Chrome浏览器...
+[2025-10-25 23:00:57,665] Chrome浏览器启动成功
+[2025-10-25 23:00:57,666] [DEBUG] 浏览器实例创建完成，当前窗口句柄数量: 1
+[2025-10-25 23:00:57,667] 正在加载保存的登录信息...
+[2025-10-25 23:00:57,668] 未找到保存的登录信息
+[2025-10-25 23:00:57,669] 浏览器启动成功
+[2025-10-25 23:00:57,672] [DEBUG] 浏览器启动后窗口句柄数量: 1
+[2025-10-25 23:00:57,672] [DEBUG] 当前窗口句柄列表: ['6E4915C4AE16E7A376894A760BEE4CE4']
+[2025-10-25 23:00:57,674] [DEBUG] 当前活动窗口URL: data:,
+[2025-10-25 23:00:57,675] [DEBUG] 当前窗口句柄: 6E4915C4AE16E7A376894A760BEE4CE4
+[2025-10-25 23:00:57,676] 正在打开新增产品页面...
+[2025-10-25 23:00:58,111] 已打开新增产品页面
+[2025-10-25 23:00:58,113] [DEBUG] 打开页面后窗口句柄数量: 1
+[2025-10-25 23:00:58,115] [DEBUG] 打开页面后窗口句柄列表: ['6E4915C4AE16E7A376894A760BEE4CE4']
+[2025-10-25 23:00:58,116] 正在检查登录状态...
+[2025-10-25 23:00:58,116] 正在检测登录状态...
+[2025-10-25 23:01:08,472] 检测到登录表单，需要手动登录
+[2025-10-25 23:01:08,473] 等待用户登录...
+[2025-10-25 23:01:08,473] 等待用户手动登录，最长等待5分钟...
+[2025-10-25 23:02:39,584] 浏览器管理出错: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0xcdfe43+66515]
+	GetHandleVerifier [0x0xcdfe84+66580]
+	(No symbol) [0x0xacdc48]
+	(No symbol) [0x0xabce80]
+	(No symbol) [0x0xadb81b]
+	(No symbol) [0x0xb41c25]
+	(No symbol) [0x0xb5c4d9]
+	(No symbol) [0x0xb3afc6]
+	(No symbol) [0x0xb0c2ca]
+	(No symbol) [0x0xb0d154]
+	GetHandleVerifier [0x0xf37353+2521315]
+	GetHandleVerifier [0x0xf322d3+2500707]
+	GetHandleVerifier [0x0xd07c94+229924]
+	GetHandleVerifier [0x0xcf81f8+165768]
+	GetHandleVerifier [0x0xcfecad+193085]
+	GetHandleVerifier [0x0xce8158+100072]
+	GetHandleVerifier [0x0xce82f0+100480]
+	GetHandleVerifier [0x0xcd25aa+11066]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7789d09b+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7789d021+561]
+
+[2025-10-25 23:02:39,586] 浏览器已启动
+[2025-10-25 23:02:42,127] 浏览器已关闭
+[2025-10-25 23:02:47,744] 正在启动浏览器...
+[2025-10-25 23:02:47,745] 使用已存在的浏览器实例
+[2025-10-25 23:02:52,029] 正在启动浏览器...
+[2025-10-25 23:02:52,031] 使用已存在的浏览器实例
+[2025-10-25 23:02:52,116] 浏览器已关闭
+[2025-10-25 23:02:53,740] 正在启动浏览器...
+[2025-10-25 23:02:53,741] 使用已存在的浏览器实例
+[2025-10-25 23:02:54,768] 正在启动浏览器...
+[2025-10-25 23:02:54,769] 使用已存在的浏览器实例
+[2025-10-25 23:02:55,544] 正在启动浏览器...
+[2025-10-25 23:02:55,545] 使用已存在的浏览器实例
+[2025-10-25 23:02:56,087] 正在启动浏览器...
+[2025-10-25 23:02:56,088] 使用已存在的浏览器实例
+[2025-10-25 23:02:56,650] 正在启动浏览器...
+[2025-10-25 23:02:56,652] 使用已存在的浏览器实例
+[2025-10-25 23:02:57,120] 浏览器已关闭
+[2025-10-25 23:05:00,916] 窗口已置顶
+[2025-10-25 23:05:02,269] 取消窗口置顶

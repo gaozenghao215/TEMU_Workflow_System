@@ -1,0 +1,171 @@
+{
+  "excel_path": "D:/TEMU/ComfyUI-CustomVip/output/gzh套图/批量上架.xlsx",
+  "image_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh套图",
+  "delay": 2,
+  "start_sku": "",
+  "clean_after": 30,
+  "clean_count": 200,
+  "category": "所有分类",
+  "pin_to_top": false,
+  "wait_minutes": 1,
+  "white_detail_urls": [
+    "https://img.kwcdn.com/product/fancy/687a2c01-459a-4e05-a148-5d63cbe10d94.jpg",
+    "https://img.kwcdn.com/product/fancy/77c66fff-8887-4dd2-9271-28b851bc27be.jpg",
+    "https://img.kwcdn.com/product/fancy/e8f17a7f-0b6b-442a-8027-b37b35302344.jpg",
+    "https://img.kwcdn.com/product/fancy/939a63a8-9ca3-4b66-8ace-74c58af52bdb.jpg"
+  ],
+  "black_detail_urls": [
+    "https://img.kwcdn.com/product/fancy/d54d6059-ac36-47f6-9df6-7ae1a9a56234.jpg",
+    "https://img.kwcdn.com/product/fancy/7dee3dd3-372b-487d-8fcb-58d153a38fc1.jpg",
+    "https://img.kwcdn.com/product/fancy/cbf8ad64-1aaf-49d1-819c-bce86d8a070e.jpg",
+    "https://img.kwcdn.com/product/fancy/8b316d89-6dd0-461f-847a-df57214b3135.jpg"
+  ],
+  "detail_image_choice": "black",
+  "cookies": [
+    {
+      "domain": "www.dianxiaomi.com",
+      "httpOnly": true,
+      "name": "JSESSIONID",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "9714EC1A553774F71DC1BC44300F8179"
+    },
+    {
+      "domain": ".dianxiaomi.com",
+      "httpOnly": false,
+      "name": "Hm_lpvt_f8001a3f3d9bf5923f780580eb550c0b",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "1761444309"
+    },
+    {
+      "domain": ".dianxiaomi.com",
+      "expiry": 1792980308,
+      "httpOnly": false,
+      "name": "Hm_lvt_f8001a3f3d9bf5923f780580eb550c0b",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "1761442028"
+    },
+    {
+      "domain": ".dianxiaomi.com",
+      "httpOnly": false,
+      "name": "HMACCOUNT",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "E401306059B5E392"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "expiry": 1792546188,
+      "httpOnly": true,
+      "name": "dxm_i",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "MjE3MDQyMyFhVDB5TVRjd05ESXohMTdjZjkxZDE3MzhiYTgwNTAzNTBiMTMyYmZlYmY0ZGM"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "expiry": 1792546188,
+      "httpOnly": true,
+      "name": "dxm_s",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "bMnefIzYLvZE58dsAf2fBhDzRe8g_2bi7MQB55rjjBo"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "expiry": 1792546188,
+      "httpOnly": true,
+      "name": "dxm_w",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "NGU3MTAwMjk2OWZjZDQ2ODEzYjg2OWU5MzFhZWRmNGIhZHowMFpUY3hNREF5T1RZNVptTmtORFk0TVROaU9EWTVaVGt6TVdGbFpHWTBZZyEzODFjNzBlZmU3MTBlY2YyNGZlYWYwOGUyZWMyYzk1Yg"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "httpOnly": true,
+      "name": "dxm_vc",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "OWM3NTQwNjY4OTc4YzE0YmRhNGE5MzY1MmEyODcwZmEhMTc2MTQ0MzY5MzU5Mw"
+    },
+    {
+      "domain": "www.dianxiaomi.com",
+      "httpOnly": true,
+      "name": "dxm_vc",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "MzQ5YmRkNDQxZjVkZjUwYzU2NTJiMWE1YTI0MDAwOTIhMTc2MTQ0NDMwNTk1Mg"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "expiry": 1792546188,
+      "httpOnly": true,
+      "name": "dxm_t",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "MTc2MTQ0MjE4NyFkRDB4TnpZeE5EUXlNVGczITE4MGZmNTRkNzRkNzViY2E3YzU0NzhmMTJlYTA2Mzhm"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "expiry": 1792546188,
+      "httpOnly": true,
+      "name": "dxm_c",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "cW1pVVZISTghWXoxeGJXbFZWa2hKT0EhNjI1ZTczMmVhMmNlODgzMjUwODAxMDRhNDkxN2M0YWQ"
+    },
+    {
+      "domain": ".dianxiaomi.com",
+      "expiry": 1792980308,
+      "httpOnly": false,
+      "name": "MYJ_fapsc5t4tc",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjIxZjUxYjdhYS1mYzViLTQxZGUtOGI5My1lODFmZTYyZjY2MjUlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjIyMTcwNDIzJTIyJTJDJTIycGFyZW50SWQlMjIlM0ElMjIyMTcwNDIzJTIyJTJDJTIyc2Vzc2lvbklkJTIyJTNBMTc2MTQ0NDMwODUyMyUyQyUyMm9wdE91dCUyMiUzQWZhbHNlJTJDJTIybGFzdEV2ZW50SWQlMjIlM0EwJTdE"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "httpOnly": true,
+      "name": "JSESSIONID",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "4EEBBE3263C1704B411CC692DB331C77"
+    },
+    {
+      "domain": ".www.dianxiaomi.com",
+      "expiry": 1764034189,
+      "httpOnly": false,
+      "name": "_dxm_ad_client_id",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "3BAF3F1B90875E8FCF95D9796E42CE4E7"
+    },
+    {
+      "domain": ".dianxiaomi.com",
+      "expiry": 1792978027,
+      "httpOnly": false,
+      "name": "MYJ_MKTG_fapsc5t4tc",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "JTdCJTdE"
+    }
+  ],
+  "last_login": "2025-10-26T10:05:08.951523"
+}

@@ -329,6 +329,28 @@ class ComfyUIAutomation:
             actual_process_count = actual_prompt_count if 'actual_prompt_count' in locals() else len(images)
             logger.info(f"实际处理数量: {actual_process_count}")
             
+            # 更新配置中的koutu和taotu数量
+            if "workflows" in self.config:
+                # 更新koutu配置
+                if "koutu" in self.config["workflows"]:
+                    self.config["workflows"]["koutu"]["count"] = actual_prompt_count
+                    logger.info(f"更新koutu配置数量为: {actual_prompt_count}")
+                else:
+                    self.config["workflows"]["koutu"] = {"count": actual_prompt_count}
+                    logger.info(f"创建koutu配置，数量为: {actual_prompt_count}")
+                
+                # 更新taotu配置
+                if "taotu" in self.config["workflows"]:
+                    # 套图数量与生图数量一致
+                    taotu_count = actual_prompt_count
+                    self.config["workflows"]["taotu"]["count"] = taotu_count
+                    logger.info(f"更新taotu配置数量为: {taotu_count}")
+                else:
+                    # 套图数量与生图数量一致
+                    taotu_count = actual_prompt_count
+                    self.config["workflows"]["taotu"] = {"count": taotu_count}
+                    logger.info(f"创建taotu配置，数量为: {taotu_count}")
+            
             # 如果配置中存在状态文件设置，则更新状态文件
             if "status_files" in self.config and "output" in self.config:
                 try:
@@ -369,9 +391,9 @@ class ComfyUIAutomation:
                 input_directory = koutu_config.get("input_dir", "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh生图")
             
             if process_count is None:
-                # 处理数量固定为100，根据项目规范
-                process_count = 100
-                logger.info(f"使用固定处理数量: {process_count}")
+                # 从配置中读取处理数量，如果配置中没有则使用默认值100
+                process_count = koutu_config.get("count", 100)
+                logger.info(f"使用配置文件中的处理数量: {process_count}")
             
             if start_index is None:
                 # 根据抠图输出目录中的图片数量计算起始位置
@@ -471,9 +493,9 @@ class ComfyUIAutomation:
                 input_directory = taotu_config.get("input_dir", "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图")
             
             if process_count is None:
-                # 处理数量固定为3，根据项目规范
-                process_count = 3
-                logger.info(f"使用固定处理数量: {process_count}")
+                # 从配置中读取处理数量，如果配置中没有则使用默认值3
+                process_count = taotu_config.get("count", 3)
+                logger.info(f"使用配置文件中的处理数量: {process_count}")
             
             if start_index is None:
                 # 根据套图输出目录中的图片数量计算起始位置（除以2）

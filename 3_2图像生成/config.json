@@ -11,11 +11,13 @@
     },
     "koutu": {
       "input_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh生图",
-      "output_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图"
+      "output_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图",
+      "count": 100
     },
     "taotu": {
       "input_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh抠图",
-      "output_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh套图"
+      "output_dir": "D:\\TEMU\\ComfyUI-CustomVip\\output\\gzh套图",
+      "count": 100
     }
   },
   "pipeline": {

@@ -232,7 +232,7 @@ class BrowserManager(QThread):
                 #"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",           # 64位系统默认安装路径
                 #"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",     # 32位程序在64位系统上的安装路径
                 # os.path.expandvars("%LOCALAPPDATA%\\Google\\Chrome\\Application\\chrome.exe"),  # 用户本地应用数据路径
-                os.path.expandvars("%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe"),  # 程序文件路径（环境变量展开）
+                #os.path.expandvars("%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe"),  # 程序文件路径（环境变量展开）
                 # os.path.expandvars("%ProgramFiles(x86)%\\Google\\Chrome\\Application\\chrome.exe") # 32位程序文件路径（环境变量展开）
             ]
             
